@@ -11,6 +11,13 @@
 
 > Grandma, I'm a cloud engineer: I keep other people's photo albums in a faraway cupboard and fix the lock whenever the rain gets in.
 
+## Why it works
+
+The whole job is translated into furniture Grandma already trusts:
+the cloud is a faraway cupboard, stored files are photo albums, and
+maintenance is fixing the lock when the rain gets in — storage,
+distance and upkeep in one sentence, with no jargon past the title.
+
 ## Run it
 
 ```sh
@@ -18,8 +25,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the entry above, exactly as shown, to `/output/entry.txt`
-(131 characters; gate limit 200).
+The program validates the entry against the bounty gate (one
+sentence, 24 of 25 words, 131 of 200 characters), writes it exactly
+as shown to `/output/entry.txt`, then reads the file back and
+compares it byte for byte before exiting.
 
 ---
 
